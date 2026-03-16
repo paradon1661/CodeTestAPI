@@ -1,0 +1,388 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|c:\\users\\paradon\\desktop\\ecom\\codeapi\\myapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|c:\\users\\paradon\\desktop\\ecom\\codeapi\\myapi\\controller\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|solutionrelative:controller\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|c:\\users\\paradon\\desktop\\ecom\\codeapi\\myapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|c:\\users\\paradon\\desktop\\ecom\\codeapi\\myapi\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|solutionrelative:services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|c:\\users\\paradon\\desktop\\ecom\\codeapi\\myapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|c:\\users\\paradon\\desktop\\ecom\\codeapi\\myapi\\controller\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|solutionrelative:controller\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|c:\\users\\paradon\\desktop\\ecom\\codeapi\\myapi\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|solutionrelative:services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|c:\\users\\paradon\\desktop\\ecom\\codeapi\\myapi\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|solutionrelative:services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|c:\\users\\paradon\\desktop\\ecom\\codeapi\\myapi\\services\\interfaces\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|solutionrelative:services\\interfaces\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|c:\\users\\paradon\\desktop\\ecom\\codeapi\\myapi\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|solutionrelative:migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|c:\\users\\paradon\\desktop\\ecom\\codeapi\\myapi\\controller\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|solutionrelative:controller\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|c:\\users\\paradon\\desktop\\ecom\\codeapi\\myapi\\controller\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|solutionrelative:controller\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|c:\\users\\paradon\\desktop\\ecom\\codeapi\\myapi\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|solutionrelative:services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|c:\\users\\paradon\\desktop\\ecom\\codeapi\\myapi\\myapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|solutionrelative:myapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|c:\\users\\paradon\\desktop\\ecom\\codeapi\\myapi\\security\\jwttokenservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|solutionrelative:security\\jwttokenservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|c:\\users\\paradon\\desktop\\ecom\\codeapi\\myapi\\security\\interfaces\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|solutionrelative:security\\interfaces\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|c:\\users\\paradon\\desktop\\ecom\\codeapi\\myapi\\dtos\\responses\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|solutionrelative:dtos\\responses\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|c:\\users\\paradon\\desktop\\ecom\\codeapi\\myapi\\dtos\\responses\\userresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|solutionrelative:dtos\\responses\\userresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|c:\\users\\paradon\\desktop\\ecom\\codeapi\\myapi\\dtos\\requests\\createuserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|solutionrelative:dtos\\requests\\createuserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|c:\\users\\paradon\\desktop\\ecom\\codeapi\\myapi\\dtos\\requests\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58CBAC-68AB-4F63-EB4F-57CA16CF5716}|MyApi.csproj|solutionrelative:dtos\\requests\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 322,
+          "SelectedChildIndex": 21,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CartService.cs",
+              "DocumentMoniker": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Services\\CartService.cs",
+              "RelativeDocumentMoniker": "Services\\CartService.cs",
+              "ToolTip": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Services\\CartService.cs",
+              "RelativeToolTip": "Services\\CartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T10:17:00.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Services\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Services\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:13:29.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Services\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IProductService.cs",
+              "ToolTip": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Services\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:13:27.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ICartService.cs",
+              "DocumentMoniker": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Services\\Interfaces\\ICartService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ICartService.cs",
+              "ToolTip": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Services\\Interfaces\\ICartService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ICartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:13:27.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:13:22.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Controller\\UsersController.cs",
+              "RelativeDocumentMoniker": "Controller\\UsersController.cs",
+              "ToolTip": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Controller\\UsersController.cs",
+              "RelativeToolTip": "Controller\\UsersController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:12:48.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Controller\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controller\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Controller\\AuthController.cs",
+              "RelativeToolTip": "Controller\\AuthController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:12:39.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MyApi",
+              "DocumentMoniker": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\MyApi.csproj",
+              "RelativeDocumentMoniker": "MyApi.csproj",
+              "ToolTip": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\MyApi.csproj",
+              "RelativeToolTip": "MyApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-16T08:30:04.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T08:17:58.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Services\\ProductService.cs",
+              "RelativeToolTip": "Services\\ProductService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAtwBMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T08:06:25.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Controller\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Controller\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Controller\\ProductsController.cs",
+              "RelativeToolTip": "Controller\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T07:52:53.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Controller\\CartController.cs",
+              "RelativeDocumentMoniker": "Controller\\CartController.cs",
+              "ToolTip": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Controller\\CartController.cs",
+              "RelativeToolTip": "Controller\\CartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T07:52:52.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "JwtTokenServices.cs",
+              "DocumentMoniker": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Security\\JwtTokenServices.cs",
+              "RelativeDocumentMoniker": "Security\\JwtTokenServices.cs",
+              "ToolTip": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Security\\JwtTokenServices.cs",
+              "RelativeToolTip": "Security\\JwtTokenServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T07:41:11.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IJwtTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Security\\Interfaces\\IJwtTokenService.cs",
+              "RelativeDocumentMoniker": "Security\\Interfaces\\IJwtTokenService.cs",
+              "ToolTip": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Security\\Interfaces\\IJwtTokenService.cs",
+              "RelativeToolTip": "Security\\Interfaces\\IJwtTokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T07:41:10.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAcwCIAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T07:23:02.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\DTOs\\Responses\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "DTOs\\Responses\\LoginResponse.cs",
+              "ToolTip": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\DTOs\\Responses\\LoginResponse.cs",
+              "RelativeToolTip": "DTOs\\Responses\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T07:18:29.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\DTOs\\Responses\\UserResponse.cs",
+              "RelativeDocumentMoniker": "DTOs\\Responses\\UserResponse.cs",
+              "ToolTip": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\DTOs\\Responses\\UserResponse.cs",
+              "RelativeToolTip": "DTOs\\Responses\\UserResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T07:18:29.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CreateUserRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\DTOs\\Requests\\CreateUserRequest.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\CreateUserRequest.cs",
+              "ToolTip": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\DTOs\\Requests\\CreateUserRequest.cs",
+              "RelativeToolTip": "DTOs\\Requests\\CreateUserRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T07:18:27.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\DTOs\\Requests\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\DTOs\\Requests\\LoginRequest.cs",
+              "RelativeToolTip": "DTOs\\Requests\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T07:18:25.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Paradon\\Desktop\\ECOM\\CodeAPI\\MyApi\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-10T14:58:09.824Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+2026-03-16 14:57:04.435 +07:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5271: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2026-03-16 15:01:09.109 +07:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5271: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2026-03-16 15:07:06.607 +07:00 [INF] HTTP GET /api/Products responded 307 in 15.8612 ms
+2026-03-16 15:07:14.174 +07:00 [INF] HTTP GET /api/Products responded 200 in 7314.4698 ms
+2026-03-16 15:12:41.184 +07:00 [INF] HTTP GET /api/Products responded 307 in 4.4277 ms
+2026-03-16 15:13:32.663 +07:00 [ERR] Failed executing DbCommand (37ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Id], [p].[CreatedAtUtc], [p].[Description], [p].[Name], [p].[Price], [p].[StockQuantity]
+FROM [Products] AS [p]
+ORDER BY [p].[Id] DESC
+2026-03-16 15:13:32.703 +07:00 [ERR] An exception occurred while iterating over the results of a query for context type 'MyApi.Data.AppDbContext'.
+System.InvalidOperationException: There is already an open DataReader associated with this Connection which must be closed first.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__209_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.InvalidOperationException: There is already an open DataReader associated with this Connection which must be closed first.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__209_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2026-03-16 15:15:44.016 +07:00 [INF] HTTP GET /api/Products responded 307 in 9.0035 ms
+2026-03-16 15:15:56.089 +07:00 [INF] HTTP GET /api/Products responded 200 in 11836.9744 ms
+2026-03-16 15:16:04.387 +07:00 [INF] HTTP GET /api/Products responded 307 in 0.1663 ms
+2026-03-16 15:16:10.436 +07:00 [INF] HTTP GET /api/Products responded 200 in 6035.6523 ms
+2026-03-16 15:33:38.717 +07:00 [INF] HTTP GET /api/Products responded 200 in 8310.1966 ms
+2026-03-16 15:35:31.715 +07:00 [INF] HTTP OPTIONS /api/Products responded 204 in 18.5729 ms
+2026-03-16 15:35:31.715 +07:00 [INF] HTTP OPTIONS /api/Cart responded 204 in 17.9803 ms
+2026-03-16 15:36:38.696 +07:00 [INF] HTTP OPTIONS /api/Products responded 204 in 0.1916 ms
+2026-03-16 15:36:41.470 +07:00 [INF] HTTP GET /api/Cart responded 401 in 2776.3730 ms
+2026-03-16 15:36:41.470 +07:00 [INF] HTTP GET /api/Cart responded 401 in 69735.3662 ms
+2026-03-16 15:36:41.471 +07:00 [INF] HTTP OPTIONS /api/Products responded 204 in 0.1263 ms
+2026-03-16 15:36:41.472 +07:00 [INF] HTTP OPTIONS /api/Cart responded 204 in 0.0681 ms
+2026-03-16 15:36:41.559 +07:00 [INF] HTTP GET /api/Cart responded 401 in 2.7151 ms
+2026-03-16 15:36:41.620 +07:00 [INF] HTTP GET /api/Products responded 200 in 2925.8223 ms
+2026-03-16 15:36:41.631 +07:00 [INF] HTTP GET /api/Products responded 200 in 69904.7621 ms
+2026-03-16 15:36:41.661 +07:00 [INF] HTTP GET /api/Products responded 200 in 27.1860 ms
+2026-03-16 15:36:42.109 +07:00 [INF] HTTP POST /api/Products responded 201 in 559.2673 ms
+2026-03-16 15:36:42.133 +07:00 [INF] HTTP GET /api/Products responded 200 in 8.0844 ms
+2026-03-16 15:36:48.671 +07:00 [INF] HTTP OPTIONS /api/Products/6 responded 204 in 0.2007 ms
+2026-03-16 15:36:48.677 +07:00 [INF] HTTP DELETE /api/Products/6 responded 405 in 0.3737 ms
+2026-03-16 15:36:49.512 +07:00 [INF] HTTP DELETE /api/Products/6 responded 405 in 0.3099 ms
+2026-03-16 15:37:37.943 +07:00 [INF] HTTP OPTIONS /api/Cart/items responded 204 in 0.1148 ms
+2026-03-16 15:37:37.960 +07:00 [INF] HTTP POST /api/Cart/items responded 401 in 0.8668 ms
+2026-03-16 15:37:38.702 +07:00 [INF] HTTP POST /api/Cart/items responded 401 in 0.3270 ms
+2026-03-16 15:37:59.525 +07:00 [INF] HTTP OPTIONS /api/Products responded 204 in 0.1726 ms
+2026-03-16 15:37:59.542 +07:00 [INF] HTTP OPTIONS /api/Cart responded 204 in 5.0106 ms
+2026-03-16 15:37:59.585 +07:00 [INF] HTTP GET /api/Cart responded 401 in 2.6035 ms
+2026-03-16 15:37:59.589 +07:00 [INF] HTTP GET /api/Products responded 200 in 27.2582 ms
+2026-03-16 15:38:02.183 +07:00 [INF] HTTP OPTIONS /api/Cart/items responded 204 in 0.2317 ms
+2026-03-16 15:38:02.188 +07:00 [INF] HTTP POST /api/Cart/items responded 401 in 0.2814 ms
+2026-03-16 15:38:04.948 +07:00 [INF] HTTP OPTIONS /api/Products responded 204 in 0.1078 ms
+2026-03-16 15:38:04.981 +07:00 [INF] HTTP GET /api/Products responded 200 in 11.1997 ms
+2026-03-16 15:39:43.827 +07:00 [INF] HTTP OPTIONS /api/Cart responded 204 in 0.1103 ms
+2026-03-16 15:39:43.843 +07:00 [INF] HTTP GET /api/Cart responded 401 in 0.5111 ms
+2026-03-16 15:39:55.869 +07:00 [INF] HTTP OPTIONS /api/Products responded 204 in 0.1944 ms
+2026-03-16 15:39:55.870 +07:00 [INF] HTTP OPTIONS /api/Cart responded 204 in 0.0509 ms
+2026-03-16 15:39:55.925 +07:00 [INF] HTTP GET /api/Cart responded 401 in 0.3348 ms
+2026-03-16 15:39:55.926 +07:00 [INF] HTTP GET /api/Products responded 200 in 23.7704 ms
+2026-03-16 15:40:02.902 +07:00 [INF] HTTP OPTIONS /api/Cart/items responded 204 in 0.8079 ms
+2026-03-16 15:40:02.908 +07:00 [INF] HTTP POST /api/Cart/items responded 401 in 0.2960 ms
+2026-03-16 15:40:05.953 +07:00 [INF] HTTP OPTIONS /api/Cart responded 204 in 0.1372 ms
+2026-03-16 15:40:05.966 +07:00 [INF] HTTP GET /api/Cart responded 401 in 0.3279 ms
+2026-03-16 15:40:08.223 +07:00 [INF] HTTP OPTIONS /api/Products responded 204 in 0.1327 ms
+2026-03-16 15:40:08.224 +07:00 [INF] HTTP GET /api/Cart responded 401 in 0.3143 ms
+2026-03-16 15:40:08.255 +07:00 [INF] HTTP GET /api/Products responded 200 in 22.5730 ms
+2026-03-16 15:41:22.146 +07:00 [INF] HTTP OPTIONS /api/Products responded 204 in 0.1057 ms
+2026-03-16 15:41:22.159 +07:00 [INF] HTTP OPTIONS /api/Cart responded 204 in 0.0916 ms
+2026-03-16 15:41:22.222 +07:00 [INF] HTTP GET /api/Products responded 200 in 37.4854 ms
+2026-03-16 15:41:22.223 +07:00 [INF] HTTP GET /api/Cart responded 401 in 0.2600 ms
+2026-03-16 15:41:27.666 +07:00 [INF] HTTP OPTIONS /api/Cart/items responded 204 in 0.0791 ms
+2026-03-16 15:41:27.673 +07:00 [INF] HTTP POST /api/Cart/items responded 401 in 0.2254 ms
+2026-03-16 15:41:29.333 +07:00 [INF] HTTP POST /api/Cart/items responded 401 in 0.2672 ms
+2026-03-16 15:41:30.062 +07:00 [INF] HTTP POST /api/Cart/items responded 401 in 0.3892 ms
+2026-03-16 15:41:31.615 +07:00 [INF] HTTP POST /api/Cart/items responded 401 in 0.3776 ms
+2026-03-16 15:41:32.182 +07:00 [INF] HTTP POST /api/Cart/items responded 401 in 0.3227 ms
+2026-03-16 15:42:06.858 +07:00 [INF] HTTP OPTIONS /api/Products responded 204 in 0.0910 ms
+2026-03-16 15:42:06.890 +07:00 [INF] HTTP GET /api/Products responded 200 in 8.9097 ms
+2026-03-16 15:42:07.087 +07:00 [INF] HTTP GET /api/Products responded 200 in 10.3502 ms
+2026-03-16 15:42:19.990 +07:00 [INF] HTTP OPTIONS /api/Products responded 204 in 0.0675 ms
+2026-03-16 15:42:20.013 +07:00 [INF] HTTP GET /api/Products responded 200 in 10.0483 ms
+2026-03-16 15:42:21.245 +07:00 [INF] HTTP GET /api/Products responded 200 in 9.1101 ms
+2026-03-16 15:42:50.950 +07:00 [INF] HTTP OPTIONS /api/Products responded 204 in 0.0528 ms
+2026-03-16 15:42:50.990 +07:00 [INF] HTTP GET /api/Products responded 200 in 28.3953 ms
+2026-03-16 15:43:17.444 +07:00 [INF] HTTP OPTIONS /api/Products responded 204 in 0.0726 ms
+2026-03-16 15:43:17.464 +07:00 [INF] HTTP GET /api/Products responded 200 in 11.9731 ms
+2026-03-16 15:43:24.278 +07:00 [INF] HTTP OPTIONS /api/Products/6 responded 204 in 0.0544 ms
+2026-03-16 15:43:24.283 +07:00 [INF] HTTP PUT /api/Products/6 responded 405 in 0.1148 ms
+2026-03-16 15:45:48.546 +07:00 [INF] HTTP OPTIONS /api/Products responded 204 in 0.0821 ms
+2026-03-16 15:45:48.578 +07:00 [INF] HTTP GET /api/Products responded 200 in 15.4391 ms
+2026-03-16 15:46:55.241 +07:00 [INF] HTTP OPTIONS /api/Products responded 204 in 0.8675 ms
+2026-03-16 15:46:55.278 +07:00 [INF] HTTP GET /api/Products responded 200 in 21.9711 ms
+2026-03-16 15:47:15.212 +07:00 [INF] HTTP OPTIONS /api/Products responded 204 in 0.0940 ms
+2026-03-16 15:47:15.284 +07:00 [INF] HTTP GET /api/Products responded 200 in 11.0249 ms
+2026-03-16 15:48:11.946 +07:00 [INF] HTTP OPTIONS /api/Products responded 204 in 1.2219 ms
+2026-03-16 15:48:11.984 +07:00 [INF] HTTP GET /api/Products responded 200 in 28.6283 ms
+2026-03-16 15:48:50.789 +07:00 [INF] HTTP OPTIONS /api/Products responded 204 in 0.0596 ms
+2026-03-16 15:48:50.833 +07:00 [INF] HTTP POST /api/Products responded 201 in 30.0567 ms
+2026-03-16 15:48:50.851 +07:00 [INF] HTTP GET /api/Products responded 200 in 10.8397 ms
+2026-03-16 15:49:00.869 +07:00 [INF] HTTP OPTIONS /api/Products/7 responded 204 in 0.0758 ms
+2026-03-16 15:49:00.876 +07:00 [INF] HTTP PUT /api/Products/7 responded 405 in 1.5979 ms
+2026-03-16 15:49:38.819 +07:00 [INF] HTTP OPTIONS /api/Products responded 204 in 9.2999 ms
+2026-03-16 15:49:42.287 +07:00 [INF] HTTP GET /api/Products responded 200 in 3281.8220 ms
+2026-03-16 15:55:16.091 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 6.1882 ms
+2026-03-16 15:55:19.346 +07:00 [INF] HTTP GET /api/products responded 200 in 3156.5605 ms
+2026-03-16 15:55:39.192 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 1.0034 ms
+2026-03-16 15:55:39.594 +07:00 [INF] HTTP GET /api/products responded 200 in 190.5008 ms
+2026-03-16 15:58:45.786 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.1482 ms
+2026-03-16 15:58:45.855 +07:00 [INF] HTTP GET /api/products responded 200 in 55.4062 ms
+2026-03-16 15:58:48.825 +07:00 [INF] HTTP OPTIONS /api/products/7/stock responded 204 in 0.2664 ms
+2026-03-16 15:58:49.185 +07:00 [INF] HTTP PATCH /api/products/7/stock responded 200 in 351.9578 ms
+2026-03-16 15:58:54.674 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.0878 ms
+2026-03-16 15:58:54.689 +07:00 [INF] HTTP GET /api/products responded 200 in 7.1609 ms
+2026-03-16 15:59:02.924 +07:00 [INF] HTTP OPTIONS /api/products/7/stock responded 204 in 0.1182 ms
+2026-03-16 15:59:02.940 +07:00 [INF] HTTP PATCH /api/products/7/stock responded 200 in 9.8846 ms
+2026-03-16 15:59:09.151 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 2.8130 ms
+2026-03-16 15:59:09.174 +07:00 [INF] HTTP GET /api/products responded 200 in 9.0098 ms
+2026-03-16 16:02:04.335 +07:00 [INF] HTTP PATCH /api/Products/1/stock responded 200 in 184.7874 ms
+2026-03-16 16:02:16.288 +07:00 [INF] HTTP PATCH /api/Products/1/stock responded 200 in 37.3106 ms
+2026-03-16 16:02:23.148 +07:00 [INF] HTTP PATCH /api/Products/1/stock responded 200 in 32.5881 ms
+2026-03-16 16:03:10.287 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.2528 ms
+2026-03-16 16:03:10.333 +07:00 [INF] HTTP GET /api/products responded 200 in 26.9447 ms
+2026-03-16 16:03:20.043 +07:00 [INF] HTTP OPTIONS /api/products/7/stock responded 204 in 0.1078 ms
+2026-03-16 16:03:20.057 +07:00 [INF] HTTP PATCH /api/products/7/stock responded 200 in 7.8397 ms
+2026-03-16 16:03:24.001 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.1844 ms
+2026-03-16 16:03:24.023 +07:00 [INF] HTTP GET /api/products responded 200 in 9.1981 ms
+2026-03-16 16:03:36.904 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.1126 ms
+2026-03-16 16:03:36.925 +07:00 [INF] HTTP GET /api/products responded 200 in 7.1093 ms
+2026-03-16 16:06:21.949 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.2033 ms
+2026-03-16 16:06:22.013 +07:00 [INF] HTTP GET /api/products responded 200 in 30.2146 ms
+2026-03-16 16:06:24.527 +07:00 [INF] HTTP OPTIONS /api/products/7/stock responded 204 in 0.0930 ms
+2026-03-16 16:06:24.545 +07:00 [INF] HTTP PATCH /api/products/7/stock responded 200 in 11.3169 ms
+2026-03-16 16:06:29.370 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.6657 ms
+2026-03-16 16:06:29.387 +07:00 [INF] HTTP GET /api/products responded 200 in 6.4429 ms
+2026-03-16 16:08:22.873 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.1798 ms
+2026-03-16 16:08:22.927 +07:00 [INF] HTTP GET /api/products responded 200 in 12.4612 ms
+2026-03-16 16:08:54.559 +07:00 [INF] HTTP OPTIONS /api/products/7/stock responded 204 in 3.0678 ms
+2026-03-16 16:08:54.594 +07:00 [INF] HTTP PATCH /api/products/7/stock responded 200 in 27.3753 ms
+2026-03-16 16:08:56.274 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.0923 ms
+2026-03-16 16:08:56.299 +07:00 [INF] HTTP GET /api/products responded 200 in 14.9717 ms
+2026-03-16 16:09:17.013 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.0666 ms
+2026-03-16 16:09:17.044 +07:00 [INF] HTTP GET /api/products responded 200 in 13.3525 ms
+2026-03-16 16:09:23.425 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.0594 ms
+2026-03-16 16:09:23.465 +07:00 [INF] HTTP GET /api/products responded 200 in 19.8168 ms
+2026-03-16 16:09:38.513 +07:00 [INF] HTTP OPTIONS /api/products/6 responded 204 in 0.0710 ms
+2026-03-16 16:09:38.585 +07:00 [INF] HTTP PUT /api/products/6 responded 200 in 61.8687 ms
+2026-03-16 16:09:38.594 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.0831 ms
+2026-03-16 16:09:38.608 +07:00 [INF] HTTP GET /api/products responded 200 in 7.9311 ms
+2026-03-16 16:09:46.520 +07:00 [INF] HTTP OPTIONS /api/products/6 responded 204 in 0.8373 ms
+2026-03-16 16:09:46.549 +07:00 [INF] HTTP PUT /api/products/6 responded 200 in 24.0562 ms
+2026-03-16 16:09:46.556 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.0468 ms
+2026-03-16 16:09:46.579 +07:00 [INF] HTTP GET /api/products responded 200 in 10.8594 ms
+2026-03-16 16:09:53.863 +07:00 [INF] HTTP OPTIONS /api/products/6 responded 204 in 0.1447 ms
+2026-03-16 16:09:53.904 +07:00 [INF] HTTP PUT /api/products/6 responded 200 in 31.7488 ms
+2026-03-16 16:09:53.912 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.0785 ms
+2026-03-16 16:09:53.942 +07:00 [INF] HTTP GET /api/products responded 200 in 13.3488 ms
+2026-03-16 16:09:58.027 +07:00 [INF] HTTP PUT /api/products/6 responded 200 in 28.0073 ms
+2026-03-16 16:09:58.040 +07:00 [INF] HTTP GET /api/products responded 200 in 6.1244 ms
+2026-03-16 16:11:34.212 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 6.5468 ms
+2026-03-16 16:11:37.414 +07:00 [INF] HTTP GET /api/products responded 200 in 3062.8958 ms
+2026-03-16 16:11:48.798 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.8784 ms
+2026-03-16 16:11:48.955 +07:00 [INF] HTTP GET /api/products responded 200 in 143.7661 ms
+2026-03-16 16:11:51.874 +07:00 [INF] HTTP GET /api/products responded 200 in 73.8971 ms
+2026-03-16 16:11:54.344 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.1034 ms
+2026-03-16 16:11:54.361 +07:00 [INF] HTTP GET /api/products responded 200 in 8.4403 ms
+2026-03-16 16:16:12.169 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 1.6229 ms
+2026-03-16 16:16:12.201 +07:00 [INF] HTTP GET /api/products responded 200 in 18.8771 ms
+2026-03-16 16:25:42.694 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.1182 ms
+2026-03-16 16:25:43.258 +07:00 [INF] HTTP POST /api/products responded 201 in 558.0657 ms
+2026-03-16 16:25:43.274 +07:00 [INF] HTTP GET /api/products responded 200 in 7.7730 ms
+2026-03-16 16:25:52.372 +07:00 [INF] HTTP OPTIONS /api/products/1/stock responded 204 in 0.1155 ms
+2026-03-16 16:25:52.549 +07:00 [INF] HTTP PATCH /api/products/1/stock responded 200 in 168.3887 ms
+2026-03-16 16:25:54.587 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.0864 ms
+2026-03-16 16:25:54.602 +07:00 [INF] HTTP GET /api/products responded 200 in 7.5808 ms
+2026-03-16 16:28:49.863 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.0963 ms
+2026-03-16 16:28:49.878 +07:00 [INF] HTTP GET /api/products responded 200 in 7.6495 ms
+2026-03-16 16:29:14.337 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.2368 ms
+2026-03-16 16:29:14.376 +07:00 [INF] HTTP GET /api/products responded 200 in 20.2198 ms
+2026-03-16 16:33:05.476 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.3663 ms
+2026-03-16 16:33:05.567 +07:00 [INF] HTTP GET /api/products responded 200 in 60.0566 ms
+2026-03-16 16:33:29.406 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 10.2567 ms
+2026-03-16 16:33:29.454 +07:00 [INF] HTTP GET /api/products responded 200 in 30.7928 ms
+2026-03-16 16:36:22.726 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.1065 ms
+2026-03-16 16:36:22.810 +07:00 [INF] HTTP GET /api/products responded 200 in 38.7175 ms
+2026-03-16 16:36:25.473 +07:00 [INF] HTTP OPTIONS /api/products/6/stock responded 204 in 0.0842 ms
+2026-03-16 16:36:25.508 +07:00 [INF] HTTP PATCH /api/products/6/stock responded 200 in 29.1657 ms
+2026-03-16 16:36:29.877 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.2023 ms
+2026-03-16 16:36:29.895 +07:00 [INF] HTTP GET /api/products responded 200 in 7.8893 ms
+2026-03-16 16:36:53.540 +07:00 [INF] HTTP OPTIONS /api/products/5/stock responded 204 in 2.5097 ms
+2026-03-16 16:36:53.574 +07:00 [INF] HTTP PATCH /api/products/5/stock responded 200 in 27.9180 ms
+2026-03-16 16:37:09.391 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.1538 ms
+2026-03-16 16:37:09.411 +07:00 [INF] HTTP GET /api/products responded 200 in 10.4894 ms
+2026-03-16 16:37:16.052 +07:00 [INF] HTTP OPTIONS /api/products/6/stock responded 204 in 0.9765 ms
+2026-03-16 16:37:16.070 +07:00 [INF] HTTP PATCH /api/products/6/stock responded 200 in 10.9292 ms
+2026-03-16 16:37:17.506 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.0783 ms
+2026-03-16 16:37:17.538 +07:00 [INF] HTTP GET /api/products responded 200 in 7.0196 ms
+2026-03-16 16:38:11.866 +07:00 [INF] HTTP OPTIONS /api/products/5/stock responded 204 in 0.4284 ms
+2026-03-16 16:38:11.911 +07:00 [INF] HTTP PATCH /api/products/5/stock responded 200 in 25.6161 ms
+2026-03-16 16:38:13.970 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.0931 ms
+2026-03-16 16:38:13.993 +07:00 [INF] HTTP GET /api/products responded 200 in 7.0676 ms
+2026-03-16 16:38:53.552 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 6.2659 ms
+2026-03-16 16:38:53.588 +07:00 [INF] HTTP POST /api/products responded 201 in 27.1959 ms
+2026-03-16 16:38:53.608 +07:00 [INF] HTTP GET /api/products responded 200 in 11.8044 ms
+2026-03-16 16:39:04.824 +07:00 [INF] HTTP OPTIONS /api/products/9 responded 204 in 0.1036 ms
+2026-03-16 16:39:04.876 +07:00 [INF] HTTP PUT /api/products/9 responded 200 in 44.3603 ms
+2026-03-16 16:39:04.883 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.0862 ms
+2026-03-16 16:39:04.894 +07:00 [INF] HTTP GET /api/products responded 200 in 5.4410 ms
+2026-03-16 16:44:01.816 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 11.6721 ms
+2026-03-16 16:44:01.964 +07:00 [INF] HTTP GET /api/products responded 200 in 55.2623 ms
+2026-03-16 16:44:03.738 +07:00 [INF] HTTP GET /api/products responded 200 in 29.8178 ms
+2026-03-16 16:45:33.362 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 6.8502 ms
+2026-03-16 16:45:33.399 +07:00 [INF] HTTP GET /api/products responded 200 in 21.8522 ms
+2026-03-16 16:45:52.490 +07:00 [INF] HTTP OPTIONS /api/products/9 responded 204 in 1.3970 ms
+2026-03-16 16:45:52.518 +07:00 [INF] HTTP PUT /api/products/9 responded 200 in 12.2070 ms
+2026-03-16 16:45:52.525 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.0610 ms
+2026-03-16 16:45:52.539 +07:00 [INF] HTTP GET /api/products responded 200 in 8.2832 ms
+2026-03-16 16:47:14.376 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.0591 ms
+2026-03-16 16:47:14.455 +07:00 [INF] HTTP POST /api/products responded 400 in 66.2189 ms
+2026-03-16 16:47:24.230 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.0602 ms
+2026-03-16 16:47:24.251 +07:00 [INF] HTTP POST /api/products responded 201 in 9.3436 ms
+2026-03-16 16:47:24.294 +07:00 [INF] HTTP GET /api/products responded 200 in 6.7590 ms
+2026-03-16 16:48:13.383 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.0572 ms
+2026-03-16 16:48:13.395 +07:00 [INF] HTTP POST /api/products responded 400 in 4.6626 ms
+2026-03-16 16:49:16.221 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.1691 ms
+2026-03-16 16:49:16.289 +07:00 [INF] HTTP GET /api/products responded 200 in 18.8460 ms
+2026-03-16 16:57:01.500 +07:00 [INF] HTTP OPTIONS /api/products/1/stock responded 204 in 5.0713 ms
+2026-03-16 16:57:01.500 +07:00 [INF] HTTP OPTIONS /api/products/2/stock responded 204 in 5.0647 ms
+2026-03-16 16:57:01.500 +07:00 [INF] HTTP OPTIONS /api/products/4/stock responded 204 in 5.1400 ms
+2026-03-16 16:57:01.500 +07:00 [INF] HTTP OPTIONS /api/products/3/stock responded 204 in 5.1801 ms
+2026-03-16 16:57:05.251 +07:00 [INF] HTTP PATCH /api/products/2/stock responded 200 in 3566.0253 ms
+2026-03-16 16:57:05.250 +07:00 [INF] HTTP PATCH /api/products/3/stock responded 200 in 3566.1039 ms
+2026-03-16 16:57:05.250 +07:00 [INF] HTTP PATCH /api/products/1/stock responded 200 in 3565.9804 ms
+2026-03-16 16:57:05.251 +07:00 [INF] HTTP PATCH /api/products/4/stock responded 200 in 3569.7688 ms
+2026-03-16 16:57:07.762 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.2880 ms
+2026-03-16 16:57:07.988 +07:00 [INF] HTTP GET /api/products responded 200 in 209.3084 ms
+2026-03-16 17:02:16.916 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.1344 ms
+2026-03-16 17:02:17.127 +07:00 [INF] HTTP POST /api/products responded 201 in 194.8279 ms
+2026-03-16 17:02:17.142 +07:00 [INF] HTTP GET /api/products responded 200 in 7.1968 ms
+2026-03-16 17:05:11.600 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.1231 ms
+2026-03-16 17:05:11.625 +07:00 [INF] HTTP GET /api/products responded 200 in 16.6813 ms
+2026-03-16 17:05:13.307 +07:00 [INF] HTTP GET /api/products responded 200 in 8.1317 ms
+2026-03-16 17:08:45.987 +07:00 [INF] HTTP OPTIONS /api/products/8/stock responded 204 in 0.1110 ms
+2026-03-16 17:08:46.035 +07:00 [INF] HTTP PATCH /api/products/8/stock responded 200 in 30.1449 ms
+2026-03-16 17:08:47.669 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.1111 ms
+2026-03-16 17:08:47.687 +07:00 [INF] HTTP GET /api/products responded 200 in 7.0097 ms
+2026-03-16 17:10:36.207 +07:00 [INF] HTTP GET /api/Cart responded 401 in 43.5292 ms
+2026-03-16 17:10:40.945 +07:00 [INF] HTTP GET /api/Cart responded 401 in 3.9920 ms
+2026-03-16 17:13:41.627 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 6.0391 ms
+2026-03-16 17:13:45.036 +07:00 [INF] HTTP GET /api/products responded 200 in 3276.3220 ms
+2026-03-16 17:13:49.619 +07:00 [INF] HTTP OPTIONS /api/products/8/stock responded 204 in 0.8634 ms
+2026-03-16 17:13:50.157 +07:00 [INF] HTTP PATCH /api/products/8/stock responded 200 in 531.2799 ms
+2026-03-16 17:13:51.844 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.1630 ms
+2026-03-16 17:13:51.908 +07:00 [INF] HTTP GET /api/products responded 200 in 45.7668 ms
+2026-03-16 17:22:38.910 +07:00 [INF] HTTP OPTIONS /api/products/7/stock responded 204 in 4.7852 ms
+2026-03-16 17:22:38.912 +07:00 [INF] HTTP OPTIONS /api/products/8/stock responded 204 in 7.9585 ms
+2026-03-16 17:22:42.114 +07:00 [INF] HTTP PATCH /api/products/7/stock responded 200 in 3067.7191 ms
+2026-03-16 17:22:42.114 +07:00 [INF] HTTP PATCH /api/products/8/stock responded 200 in 3067.1592 ms
+2026-03-16 17:22:45.270 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.4751 ms
+2026-03-16 17:22:45.518 +07:00 [INF] HTTP GET /api/products responded 200 in 223.5559 ms
+2026-03-16 17:23:14.778 +07:00 [INF] HTTP GET /api/Products/1 responded 200 in 48.5850 ms
+2026-03-16 17:38:34.211 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.0998 ms
+2026-03-16 17:38:34.256 +07:00 [INF] HTTP GET /api/products responded 200 in 33.8135 ms
+2026-03-16 17:38:58.682 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 1.2292 ms
+2026-03-16 17:38:58.707 +07:00 [INF] HTTP GET /api/products responded 200 in 8.5473 ms
+2026-03-16 17:39:00.601 +07:00 [INF] HTTP GET /api/products responded 200 in 14.8242 ms
+2026-03-16 17:39:26.606 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.0977 ms
+2026-03-16 17:39:26.641 +07:00 [INF] HTTP GET /api/products responded 200 in 18.2657 ms
+2026-03-16 18:09:34.591 +07:00 [INF] HTTP OPTIONS /api/products/8/stock responded 204 in 0.9879 ms
+2026-03-16 18:09:34.596 +07:00 [INF] HTTP OPTIONS /api/products/9/stock responded 204 in 0.0919 ms
+2026-03-16 18:09:34.724 +07:00 [INF] HTTP PATCH /api/products/9/stock responded 200 in 91.7820 ms
+2026-03-16 18:09:34.724 +07:00 [INF] HTTP PATCH /api/products/8/stock responded 200 in 104.0765 ms
+2026-03-16 18:09:36.820 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.1528 ms
+2026-03-16 18:09:36.841 +07:00 [INF] HTTP GET /api/products responded 200 in 8.5953 ms
+2026-03-16 18:09:45.036 +07:00 [INF] HTTP OPTIONS /api/products/9/stock responded 204 in 1.0038 ms
+2026-03-16 18:09:45.038 +07:00 [INF] HTTP OPTIONS /api/products/11/stock responded 204 in 0.0554 ms
+2026-03-16 18:09:45.038 +07:00 [INF] HTTP OPTIONS /api/products/10/stock responded 204 in 0.0398 ms
+2026-03-16 18:09:45.073 +07:00 [INF] HTTP PATCH /api/products/9/stock responded 200 in 23.5738 ms
+2026-03-16 18:09:45.076 +07:00 [INF] HTTP PATCH /api/products/11/stock responded 200 in 15.3469 ms
+2026-03-16 18:09:45.089 +07:00 [INF] HTTP PATCH /api/products/10/stock responded 200 in 11.5994 ms
+2026-03-16 18:09:46.747 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.3705 ms
+2026-03-16 18:09:46.763 +07:00 [INF] HTTP GET /api/products responded 200 in 7.9175 ms
+2026-03-16 18:10:26.948 +07:00 [INF] HTTP OPTIONS /api/products/8/stock responded 204 in 0.0841 ms
+2026-03-16 18:10:26.950 +07:00 [INF] HTTP OPTIONS /api/products/9/stock responded 204 in 0.0628 ms
+2026-03-16 18:10:26.981 +07:00 [INF] HTTP OPTIONS /api/products/10/stock responded 204 in 0.0943 ms
+2026-03-16 18:10:27.017 +07:00 [INF] HTTP PATCH /api/products/9/stock responded 200 in 21.1844 ms
+2026-03-16 18:10:27.013 +07:00 [INF] HTTP PATCH /api/products/8/stock responded 200 in 32.2480 ms
+2026-03-16 18:10:27.049 +07:00 [INF] HTTP PATCH /api/products/10/stock responded 200 in 19.8789 ms
+2026-03-16 18:10:29.075 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.2053 ms
+2026-03-16 18:10:29.100 +07:00 [INF] HTTP GET /api/products responded 200 in 9.0841 ms
+2026-03-16 18:15:01.825 +07:00 [INF] HTTP OPTIONS /api/products/9/stock responded 204 in 4.0648 ms
+2026-03-16 18:15:05.015 +07:00 [INF] HTTP PATCH /api/products/9/stock responded 200 in 3105.1417 ms
+2026-03-16 18:15:07.735 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.6790 ms
+2026-03-16 18:15:07.956 +07:00 [INF] HTTP GET /api/products responded 200 in 212.6668 ms
+2026-03-16 18:15:24.485 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.1592 ms
+2026-03-16 18:15:24.551 +07:00 [INF] HTTP GET /api/products responded 200 in 51.7368 ms
+2026-03-16 18:15:35.066 +07:00 [INF] HTTP OPTIONS /api/products/9 responded 204 in 0.0999 ms
+2026-03-16 18:15:35.132 +07:00 [INF] HTTP PUT /api/products/9 responded 200 in 43.8425 ms
+2026-03-16 18:15:35.143 +07:00 [INF] HTTP OPTIONS /api/products responded 204 in 0.0986 ms
+2026-03-16 18:15:35.161 +07:00 [INF] HTTP GET /api/products responded 200 in 11.5272 ms
