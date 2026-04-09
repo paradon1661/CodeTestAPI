@@ -10,8 +10,8 @@ public class AppDbContext : DbContext
     }
     public DbSet<User> Users => Set<User>();
     public DbSet<Product> Products => Set<Product>();
-    //public DbSet<Cart> Carts => Set<Cart>();
-    //public DbSet<CartItem> CartItems => Set<CartItem>();
+    public DbSet<Cart> Carts => Set<Cart>();
+    public DbSet<CartItem> CartItems => Set<CartItem>();
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
@@ -44,26 +44,26 @@ public class AppDbContext : DbContext
             );
         });
 
-        //// Cart
-        //modelBuilder.Entity<Cart>(entity =>
-        //{
-        //    entity.ToTable("Carts");
-        //    entity.HasKey(x => x.Id);
-        //    entity.HasMany(x => x.Items)
-        //          .WithOne(x => x.Cart)
-        //          .HasForeignKey(x => x.CartId)
-        //          .OnDelete(DeleteBehavior.Cascade);
-        //});
+        // Cart
+        modelBuilder.Entity<Cart>(entity =>
+        {
+            entity.ToTable("Carts");
+            entity.HasKey(x => x.Id);
+            entity.HasMany(x => x.Items)
+                  .WithOne(x => x.Cart)
+                  .HasForeignKey(x => x.CartId)
+                  .OnDelete(DeleteBehavior.Cascade);
+        });
 
-        //// CartItem
-        //modelBuilder.Entity<CartItem>(entity =>
-        //{
-        //    entity.ToTable("CartItems");
-        //    entity.HasKey(x => x.Id);
-        //    entity.HasOne(x => x.Product)
-        //          .WithMany()
-        //          .HasForeignKey(x => x.ProductId)
-        //          .OnDelete(DeleteBehavior.Restrict);
-        //});
+        // CartItem
+        modelBuilder.Entity<CartItem>(entity =>
+        {
+            entity.ToTable("CartItems");
+            entity.HasKey(x => x.Id);
+            entity.HasOne(x => x.Product)
+                  .WithMany()
+                  .HasForeignKey(x => x.ProductId)
+                  .OnDelete(DeleteBehavior.Restrict);
+        });
     }
 }
