@@ -1,0 +1,35 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.nupkg
+*.snupkg
+
+## SQLite
+*.db
+*.db-shm
+*.db-wal
+
+## Logs
+logs/
+*.log
+
+## Environment
+appsettings.Development.json
+.env
+.env.*
+
+## OS
+.DS_Store
+Thumbs.db
+
+## JetBrains Rider
+.idea/
+
+## Visual Studio Code
+.vscode/
+
+## Claude
+.claude/
